@@ -1,0 +1,19 @@
+#Sistema operativo#
+Es el software principal que controla el hardware del computador y permite que los programas funcionen.
+Gestiona recursos como memoria, procesos y archivos.
+
+#Node.js#
+Es un entorno que permite ejecutar JavaScript fuera del navegador, normalmente en servidores.
+Se usa para crear aplicaciones backend rápidas y escalables.
+
+#Aplicación server.js#
+Es el archivo principal donde se configura y ejecuta el servidor.
+Define rutas, respuestas y el comportamiento de la aplicación.
+
+#Puerto#
+Es un punto de conexión por donde el servidor recibe y envía información.
+Permite que las aplicaciones se comuniquen en la red.
+
+#Logs#
+Son registros que muestran lo que ocurre en el sistema o servidor.
+Ayudan a detectar errores y monitorear el funcionamiento de la aplicación.
